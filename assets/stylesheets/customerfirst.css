@@ -1,0 +1,9 @@
+:root { --md-primary-fg-color: #064C5C; --md-accent-fg-color: #B7E141; }
+.md-typeset h1 { font-weight: 800; letter-spacing: -0.03em; }
+.md-typeset h2 { font-weight: 700; }
+.md-typeset .grid.cards > ul > li { border-radius: 16px; }
+.hero { padding: 2.4rem; border-radius: 24px; background: linear-gradient(135deg, rgba(6,76,92,.12), rgba(183,225,65,.16)); margin-bottom: 2rem; }
+.hero h1 { margin-bottom: .4rem; }
+.os-label { font-size: .76rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; color: var(--md-accent-fg-color); }
+.good { border-left: 4px solid #2e7d32; padding-left: 1rem; }
+.bad { border-left: 4px solid #c62828; padding-left: 1rem; }
