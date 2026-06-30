@@ -1,39 +1,104 @@
 site_name: CustomerFirst OS
-site_description: The Operating System for Modern Transformation
+site_description: The living operating system for modern public service transformation
+site_url: https://digipete.github.io/CFOS/
+repo_url: https://github.com/digipete/CFOS
+edit_uri: edit/main/docs/
+
 theme:
   name: material
+  language: en
+  logo: assets/diagrams/cfos-mark.svg
+  favicon: assets/diagrams/cfos-mark.svg
+  palette:
+    - scheme: default
+      primary: teal
+      accent: lime
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: lime
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
   features:
     - navigation.sections
+    - navigation.expand
     - navigation.instant
-    - content.code.copy
+    - navigation.top
     - search.highlight
+    - search.suggest
+    - content.action.edit
+    - content.code.copy
+    - toc.follow
+
+extra_css:
+  - assets/stylesheets/customerfirst.css
+
 markdown_extensions:
   - admonition
-  - tables
   - attr_list
-  - pymdownx.superfences
-  - pymdownx.details
-  - pymdownx.tabbed
+  - md_in_html
+  - tables
   - toc:
       permalink: true
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
 plugins:
   - search
+
 nav:
-  - Home: docs/index.md
+  - Home: index.md
+  - Getting started:
+      - How to use the OS: getting-started/how-to-use.md
+      - Contributing: getting-started/contributing.md
+      - Release model: getting-started/release-model.md
   - Philosophy:
-      - Why: docs/philosophy/why.md
-      - Beliefs: docs/philosophy/beliefs.md
-      - Principles: docs/philosophy/principles.md
-  - Operating System:
-      - Overview: docs/operating-system/overview.md
-      - Operating Model: docs/operating-system/operating-model.md
+      - Why CustomerFirst OS exists: philosophy/why.md
+      - Beliefs: philosophy/beliefs.md
+      - Principles: philosophy/principles.md
+      - Manifesto: philosophy/manifesto.md
+  - Operating system:
+      - Overview: operating-system/overview.md
+      - Operating model: operating-system/operating-model.md
+      - Missions: operating-system/missions.md
+      - Squads and professions: operating-system/squads-and-professions.md
+      - Leadership: operating-system/leadership.md
   - Delivery:
-      - Lifecycle: docs/delivery/lifecycle.md
+      - Lifecycle: delivery/lifecycle.md
+      - Discovery: delivery/discovery.md
+      - Test and learn: delivery/test-and-learn.md
+      - Delivery and scaling: delivery/delivery-and-scaling.md
   - Decisions:
-      - Framework: docs/decisions/framework.md
+      - Framework: decisions/framework.md
+      - Decision domains: decisions/domains.md
+      - Decision records: decisions/decision-records.md
   - Practices:
-      - Architecture: docs/practices/architecture.md
+      - Architecture: practices/architecture.md
+      - Engineering: practices/engineering.md
+      - Service design: practices/service-design.md
+      - Delivery management: practices/delivery-management.md
+      - AI: practices/ai.md
   - Patterns:
-      - Pattern Library: docs/patterns/discovery-patterns.md
+      - Pattern library: patterns/index.md
+      - Good discovery: patterns/good-discovery.md
+      - Mission reset: patterns/mission-reset.md
+      - Anti-patterns: patterns/anti-patterns.md
   - Evidence:
-      - Mission Health: docs/evidence/mission-health.md
+      - Mission health: evidence/mission-health.md
+      - Metrics: evidence/metrics.md
+      - Learning: evidence/learning.md
+  - Templates:
+      - Mission canvas: templates/mission-canvas.md
+      - Decision record: templates/decision-record.md
+      - Pattern: templates/pattern.md
+      - Retrospective: templates/retrospective.md
