@@ -1,0 +1,39 @@
+site_name: CustomerFirst OS
+site_description: The Operating System for Modern Transformation
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.instant
+    - content.code.copy
+    - search.highlight
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.tabbed
+  - toc:
+      permalink: true
+plugins:
+  - search
+nav:
+  - Home: docs/index.md
+  - Philosophy:
+      - Why: docs/philosophy/why.md
+      - Beliefs: docs/philosophy/beliefs.md
+      - Principles: docs/philosophy/principles.md
+  - Operating System:
+      - Overview: docs/operating-system/overview.md
+      - Operating Model: docs/operating-system/operating-model.md
+  - Delivery:
+      - Lifecycle: docs/delivery/lifecycle.md
+  - Decisions:
+      - Framework: docs/decisions/framework.md
+  - Practices:
+      - Architecture: docs/practices/architecture.md
+  - Patterns:
+      - Pattern Library: docs/patterns/discovery-patterns.md
+  - Evidence:
+      - Mission Health: docs/evidence/mission-health.md
